@@ -1,5 +1,5 @@
 
 AWS Account CreationAccount Creation
 
-![](https://www.dropbox.com/s/kda9kw0ctn93oo6/lab01.png?dl=0)
+![](https://onedrive.live.com/redir?resid=2C13DC5C093713B9!5098&authkey=!AEsxNxYw9HX93PA&v=3&ithint=photo%2cjpg)
 
